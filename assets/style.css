@@ -229,6 +229,65 @@ cite {
   color: #fff;
 }
 
+.footer__links {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255,255,255,0.15);
+}
+
+.footer__links a {
+  color: rgba(255,255,255,0.6);
+  text-decoration: none;
+  font-size: 0.8rem;
+  transition: color .2s;
+}
+
+.footer__links a:hover {
+  color: #fff;
+}
+
+/* ---- PRIVACY PAGE ---- */
+.hero--light {
+  background: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.block--legal {
+  max-width: 100%;
+}
+
+.block--legal h2 {
+  font-family: var(--font-sans);
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  margin: 40px 0 12px;
+  color: var(--color-accent);
+}
+
+.block--legal h2:first-of-type {
+  margin-top: 0;
+}
+
+.block--legal ul {
+  padding-left: 1.4em;
+  margin-bottom: 1.2em;
+}
+
+.block--legal ul li {
+  margin-bottom: 0.4em;
+}
+
+.privacy__updated {
+  margin-top: 48px;
+  padding-top: 20px;
+  border-top: 1px solid var(--color-border);
+  font-family: var(--font-sans);
+  font-size: 0.82rem;
+  color: var(--color-muted);
+}
+
 /* ---- RESPONSIVE ---- */
 @media (max-width: 640px) {
   .hero { padding: 48px 0 44px; }
